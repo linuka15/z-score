@@ -1,0 +1,6 @@
+{
+  "name": "Sri Lankan A/L Z-Score Calculator & Academic Advisor",
+  "description": "Calculate subject and final G.C.E. A/L Z-Scores with realistic national distributions, UGC degree eligibility checks, district cutoffs, and AI academic advising.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
